@@ -664,6 +664,7 @@ export const PEOPLE: Person[] = [
   {
     name: "Saatvik Santosh",
     photo: "/media/people/saatvik-santosh.webp",
+    founder: true,
     bio: "Built the Capture Success website and handles the technical side of team projects, from web development to microcontrollers, sensors and hardware prototyping.",
     linkedin: "https://www.linkedin.com/in/saatvik-santosh-063983416/",
   },
